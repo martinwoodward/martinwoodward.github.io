@@ -196,14 +196,14 @@
     ultrahtml "^1.7.0"
     vite "^8.3.5"
 
-"@astrojs/rss@4.0.19":
-  version "4.0.19"
-  resolved "https://registry.yarnpkg.com/@astrojs/rss/-/rss-4.0.19.tgz#a0e6198dba8125fc3e0d8a2645d0987f538cbc09"
-  integrity sha512-e+z5wYeYtffQdHQO8c2tkSd2JEBdAuRXJV4ZEU5IxkYeE6e39woDd7nw1PH1Kk2tEYNCYuKdylnnbhGmt61awA==
+"@astrojs/rss@4.0.20":
+  version "4.0.20"
+  resolved "https://registry.yarnpkg.com/@astrojs/rss/-/rss-4.0.20.tgz#c969f7bf6db15b1fc31fe8fba756154dc7ec0bb9"
+  integrity sha512-sCVmRCW0JabcHFx0K7KI/FTik9RRDpJUimOtJgW1YC0A6sHCIk572PcUkadVlm50IRtu8zWSvZ8ik/4rvilyEg==
   dependencies:
-    fast-xml-parser "^5.5.7"
+    fast-xml-parser "^5.12.1"
     piccolore "^0.1.3"
-    zod "^4.3.6"
+    zod "^4.6.7"
 
 "@astrojs/runtime@^0.1.1", "@astrojs/runtime@^0.1.2":
   version "0.1.2"
@@ -2549,7 +2549,7 @@ fast-xml-builder@^1.3.2:
     path-expression-matcher "^1.6.2"
     xml-naming "^0.3.0"
 
-fast-xml-parser@^5.5.7:
+fast-xml-parser@^5.12.1:
   version "5.12.1"
   resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-5.12.1.tgz#a0f3ebed7a1107db9456c0dd0ed233cbc00ae709"
   integrity sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==
