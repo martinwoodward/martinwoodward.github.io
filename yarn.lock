@@ -190,10 +190,10 @@
     unified "^11.0.5"
     yaml "^2.9.1"
 
-"@astrojs/internal-helpers@^0.14.1":
-  version "0.14.1"
-  resolved "https://registry.yarnpkg.com/@astrojs/internal-helpers/-/internal-helpers-0.14.1.tgz#9b86c055e54fafc4e08f2cb03d8c91783dcc5fc8"
-  integrity sha512-Rwzc8NdRBQAaL+G2W9NyyT6BYrVuaBUPrjSF8hKCr3EG2W/74ALLy6hByL59t8XqJ4if9p1gYr8VITX6Cdtzxw==
+"@astrojs/internal-helpers@^0.14.1", "@astrojs/internal-helpers@^0.14.2":
+  version "0.14.2"
+  resolved "https://registry.yarnpkg.com/@astrojs/internal-helpers/-/internal-helpers-0.14.2.tgz#6f6620f3bfbc26061dfb2996d3d863bbecf9cc8f"
+  integrity sha512-d/qsqQs4sg4jgWD8sRhNOYm/tLt6UNFPHR/+AL2gsZnYibPwYHeyWroPNAI+Qar5FSlsBRTFlWDQbPwZmlnpfA==
   dependencies:
     "@types/hast" "^3.0.5"
     "@types/mdast" "^4.0.4"
@@ -283,10 +283,10 @@
     piccolore "^0.1.3"
     zod "^4.6.7"
 
-"@astrojs/runtime@^0.1.6", "@astrojs/runtime@^0.1.7":
-  version "0.1.7"
-  resolved "https://registry.yarnpkg.com/@astrojs/runtime/-/runtime-0.1.7.tgz#e7f6219c8f09ea297013f5ab51e0e0d55fd18294"
-  integrity sha512-soDcf4W4YUNhbH1v5KnDvIacVBVWOI1hfnsKxUhdVlD6Nq+JepvVJg4AYp4Yfj9Re49UtWQcIl3lTEPzWfJa2Q==
+"@astrojs/runtime@^0.1.8":
+  version "0.1.8"
+  resolved "https://registry.yarnpkg.com/@astrojs/runtime/-/runtime-0.1.8.tgz#cabf8d3c25a4cc66ed2b57f2fbfbf6c037718550"
+  integrity sha512-H7No7i5EKCByhHET7d4fTYH0D/2n5DuI8zP6PMKtvTUWJG7i9uPti0qRcO3SEkGPhsihzhz0jI2MLWPqOtlFaQ==
   dependencies:
     "@oslojs/encoding" "^1.1.0"
     clsx "^2.1.1"
@@ -309,14 +309,14 @@
     is-docker "^4.0.0"
     package-manager-detector "^1.9.0"
 
-"@astrojs/vite-plugin-astro@^0.1.9":
-  version "0.1.9"
-  resolved "https://registry.yarnpkg.com/@astrojs/vite-plugin-astro/-/vite-plugin-astro-0.1.9.tgz#feb8118319df26707db51c20573ede2386f1843a"
-  integrity sha512-X3OPR5eJ4wrJYO7DmCMGBBd8BwpDJdgle25q+meh0dRl7R+UDvmasF3AWLNDZVHggFYfscOTyEm14nSF+cGzgg==
+"@astrojs/vite-plugin-astro@^0.1.10":
+  version "0.1.10"
+  resolved "https://registry.yarnpkg.com/@astrojs/vite-plugin-astro/-/vite-plugin-astro-0.1.10.tgz#6c860718ab716df4f7c5e3a802f91f52aad0e52c"
+  integrity sha512-lgKNjQsvbKpO1kfAY99/AkqsJlBD80nE9mcDtSq61Q286kZJhd6FOCmZrN3xrpuDdc+n4F6TADMTeq+R0Okq0g==
   dependencies:
     "@astrojs/compiler-rs" "^0.6.0"
-    "@astrojs/internal-helpers" "^0.14.1"
-    "@astrojs/runtime" "^0.1.6"
+    "@astrojs/internal-helpers" "^0.14.2"
+    "@astrojs/runtime" "^0.1.8"
     common-ancestor-path "^2.0.0"
     devalue "^6.0.4"
     magic-string "^1.4.5"
@@ -1960,17 +1960,17 @@ astro-font@^1.2.0:
   resolved "https://registry.yarnpkg.com/astro-font/-/astro-font-1.2.0.tgz#0aecb586b4a68a450ee41d81c6313ab571da915a"
   integrity sha512-Jcgag+vUQQIlw/RBMrQ+lsDc+m0Weyjke3+ilK9lWIJVkTn24jUKBS0FE7Zi+ojDMVSyasJ8HEmHzKizJL3SkA==
 
-astro@7.5.5:
-  version "7.5.5"
-  resolved "https://registry.yarnpkg.com/astro/-/astro-7.5.5.tgz#c2d99cedb872939fc937fa681159e90b58856926"
-  integrity sha512-vPxGQhnruSR17WgLkh49xVuyiJsj6FIhF/QYocqws2H4yK1I5td9LVAUOeVPORxXkw7s4qtsnzr9n7IXk6vgsw==
+astro@7.5.6:
+  version "7.5.6"
+  resolved "https://registry.yarnpkg.com/astro/-/astro-7.5.6.tgz#a6a6bc82ae24b39b848198c66f1d4b7608772507"
+  integrity sha512-CC+N9N1BkeJuFybLovXL/to3Fzspf1ZlUfS8E0Q28tDtZDaJ8PHVbQViduFgmwojnIHA0pfFyj018EL0v6IR3A==
   dependencies:
     "@astrojs/compiler-rs" "^0.6.0"
-    "@astrojs/internal-helpers" "^0.14.1"
+    "@astrojs/internal-helpers" "^0.14.2"
     "@astrojs/markdown-satteri" "^0.5.1"
-    "@astrojs/runtime" "^0.1.7"
+    "@astrojs/runtime" "^0.1.8"
     "@astrojs/telemetry" "^3.4.2"
-    "@astrojs/vite-plugin-astro" "^0.1.9"
+    "@astrojs/vite-plugin-astro" "^0.1.10"
     "@capsizecss/unpack" "^4.0.1"
     "@clack/prompts" "^1.9.0"
     "@oslojs/encoding" "^1.1.0"
